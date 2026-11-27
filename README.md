@@ -120,3 +120,12 @@ node scripts/capture-ai-snapshot.mjs                        # AI-mode snapshot w
 ```
 
 MIT. Public demo app written for this experiment — no real product code.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [ARIA Snapshots: The Assertion Layer Your Locators Are Missing](https://garyparker.dev/blog/aria-snapshots-assertion-layer)
+- Video: [youtu.be/9WFYtsjx6N0](https://youtu.be/9WFYtsjx6N0)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
